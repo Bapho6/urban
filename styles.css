@@ -1,0 +1,195 @@
+:root{
+
+--color1:#472825;
+--color2:#96786F;
+--color3:#D3AB80;
+--color4:#FDE4BC;
+--color5:#FFF4E2;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:var(--color5);
+color:var(--color1);
+transition:0.4s;
+}
+
+/* HEADER */
+
+header{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:var(--color1);
+color:white;
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+}
+
+#modo{
+background:none;
+border:none;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://www.izapatillas.com/img/cms/NER%20ERA/descarga.jpg");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.btn{
+background:var(--color2);
+color:white;
+padding:14px 30px;
+border-radius:8px;
+text-decoration:none;
+margin-top:20px;
+}
+
+/* GALERIA */
+
+#gorras{
+padding:80px 10%;
+text-align:center;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px;
+}
+
+.card button{
+background:var(--color3);
+border:none;
+padding:10px 20px;
+margin-bottom:20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* REDES */
+
+#redes{
+background:var(--color4);
+padding:60px;
+text-align:center;
+}
+
+.social a{
+margin:10px;
+text-decoration:none;
+font-weight:600;
+color:var(--color1);
+}
+
+/* FOOTER */
+
+footer{
+background:var(--color1);
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:26px;
+padding:16px;
+border-radius:50%;
+text-decoration:none;
+}
+
+/* ANIMACIONES */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:0.8s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* DARK MODE */
+
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .card{
+background:#1f1f1f;
+}
+
+.dark #redes{
+background:#1a1a1a;
+}
